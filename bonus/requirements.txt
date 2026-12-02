@@ -1,0 +1,8 @@
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+soundfile>=0.12
+pyloudnorm>=0.1.1
+reportlab>=4.0
+# Optional, for an independent EBU R128 / true-peak cross-check:
+imageio-ffmpeg>=0.5
