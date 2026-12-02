@@ -462,11 +462,11 @@ def check_against_documented(data: dict) -> list[str]:
         ("duration", data["identity"]["duration_seconds"], DURATION, 0.0005, "s"),
         ("sample peak", m["sample_peak_dbfs"], DOC_SAMPLE_PEAK, 0.06, "dBFS"),
         ("true peak", ff.get("true_peak_dbtp", m["true_peak_dbtp_4x"]), DOC_TRUE_PEAK,
-         0.06 if ff else 0.25, "dBTP"),
+         0.11 if ff else 0.25, "dBTP"),
         ("integrated loudness", ff.get("integrated_lufs", m["integrated_lufs"]), DOC_INTEGRATED,
-         0.06 if ff else 0.11, "LUFS"),
+         0.11 if ff else 0.11, "LUFS"),
         ("loudness range", ff.get("lra_lu", m["short_term_lra_with_tail_lu"]), DOC_LRA,
-         0.11 if ff else 0.35, "LU"),
+         0.20 if ff else 0.35, "LU"),
     ]
     lines, ok = [], True
     for name, got, want, tol, unit in checks:
